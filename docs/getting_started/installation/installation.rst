@@ -93,7 +93,7 @@ To conduct these unit tests via ``pytest``, perform the following command from t
     equal to your full and local GOMC binary directory in order for the 
     ``test_fit_dihedral_with_gomc.py`` file not to fail all the unit tests (``pytest``).
     
-    Example: **gomc_binary_directory = /Users/brad/Programs/GOMC/GOMC_2_75a/bin**  
+    Example: **gomc_binary_directory = /Users/brad/Programs/GOMC/GOMC_2_80/bin**  
     
 
 Building the documentation
