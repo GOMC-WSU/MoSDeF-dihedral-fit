@@ -2,7 +2,7 @@ name: mosdef_dihedral_fit
 channels:
   - conda-forge
 dependencies:
-  - python>=3.12.*,<3.13
+  - python>=3.12.*,<3.14
   - vmd-python
   - ipython
   - mock
