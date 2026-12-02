@@ -3,7 +3,7 @@ Installation
 ============
 
 .. note::
-    The GOMC >= v2.75 software need to be installed manually, outside of this Python install,
+    The GOMC >= v2.80 software need to be installed manually, outside of this Python install,
     with it's directory/path specified in the dihedral fit function.
 
 Installation with `mamba <https://github.com/mamba-org/mamba>`_ (Recommended)
@@ -73,7 +73,7 @@ To check all the files using pre-commit, run::
 Supported Python Versions
 -------------------------
 
-``Python 3.10 and 3.11`` are currently the only officially supported and tested version during the
+``Python 3.12`` are currently the only officially supported and tested version during the
 software development. Older versions of ``Python`` may work, but they are not guaranteed to work.
 
 Testing your installation
@@ -93,7 +93,7 @@ To conduct these unit tests via ``pytest``, perform the following command from t
     equal to your full and local GOMC binary directory in order for the 
     ``test_fit_dihedral_with_gomc.py`` file not to fail all the unit tests (``pytest``).
     
-    Example: **gomc_binary_directory = /Users/brad/Programs/GOMC/GOMC_2_75a/bin**  
+    Example: **gomc_binary_directory = /Users/brad/Programs/GOMC/GOMC_2_80/bin**  
     
 
 Building the documentation

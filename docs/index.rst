@@ -9,7 +9,7 @@ dihedrals, then also analytically converts them to the periodic/`CHARMM <https:/
 Ryckaert-Bellemans (RB) torsion.
 
 The **MoSDeF-dihedral-fit** software produces dihedral fits for existing force fields, compatible with
-`GPU Optimized Monte Carlo (GOMC) >= v2.75 <http://gomc.eng.wayne.edu>`_ and
+`GPU Optimized Monte Carlo (GOMC) >= v2.80 <http://gomc.eng.wayne.edu>`_ and
 `Molecular Simulation Design Framework (MoSDeF) <https://mosdef.org>`_, with only tens of lines of python code,
 the `Gaussian 16 <https://gaussian.com>`_ log files, and a **mol2** file.
 

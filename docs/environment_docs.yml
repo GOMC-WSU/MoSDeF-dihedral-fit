@@ -3,7 +3,7 @@ channels:
   - conda-forge
   - defaults
 dependencies:
-  - python>=3.11.*,<3.12
+  - python>=3.12.*,<3.13
   - vmd-python
   - ipython
   - mock
@@ -11,13 +11,13 @@ dependencies:
   - pytest
   - pytest-cov
   - coverage
-  - numpy<2
-  - mosdef-gomc=1.4.0
-  - foyer=0.12.1
-  - forcefield-utilities=0.3.0
-  - gmso=0.12.4
-  - mbuild=0.17.1
-  - setuptools<82
+  - numpy
+  - mosdef-gomc
+  - forcefield-utilities>=0.4.0
+  - foyer>=1.0.1
+  - gmso>=0.12.4
+  - mbuild>=1.2.1
+  - setuptools
   - pre-commit
   - numpydoc
   - sphinx
