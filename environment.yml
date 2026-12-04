@@ -11,7 +11,7 @@ dependencies:
   - pytest-cov
   - coverage
   - numpy
-  - mosdef-gomc
+  - mosdef-gomc>=1.7.0
   - forcefield-utilities>=0.4.0
   - foyer>=1.0.1
   - gmso>=0.12.4
