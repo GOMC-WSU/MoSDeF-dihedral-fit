@@ -10,7 +10,7 @@ from setuptools import find_packages, setup
 
 #########################################
 NAME = "MoSDeF-dihedral-fit"
-VERSION = "0.2.0"
+VERSION = "0.3.0"
 ISRELEASED = True
 if ISRELEASED:
     __version__ = VERSION
